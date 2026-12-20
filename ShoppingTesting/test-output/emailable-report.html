@@ -1,0 +1,46 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">EasyShop Automation Suite</th></tr>
+<tr><td><a href="#t0">Online Shopping Regression Tests</a></td><td class="num">17</td><td class="num">0</td><td class="num">0</td><td class="num attn">3</td><td class="num">53,586</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">EasyShop Automation Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Online Shopping Regression Tests &#8212; failed</th></tr><tr class="failedeven"><td rowspan="2">com.Selenium.CartTest</td><td><a href="#m0">verifyCartCount</a></td><td rowspan="1">1797587991339</td><td rowspan="1">301</td></tr><tr class="failedeven"><td><a href="#m1">verifyEmptyCartOrder</a></td><td rowspan="1">1797587996782</td><td rowspan="1">270</td></tr><tr class="failedodd"><td rowspan="1">com.Selenium.CustomerDetailsTest</td><td><a href="#m2">verifyEmptyName</a></td><td rowspan="1">1797588012646</td><td rowspan="1">61</td></tr><tr><th colspan="4">Online Shopping Regression Tests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">com.Selenium.CartTest</td><td><a href="#m3">addProductToCart</a></td><td rowspan="1">1797587988707</td><td rowspan="1">313</td></tr><tr class="passedeven"><td><a href="#m4">placeOrder</a></td><td rowspan="1">1797587994001</td><td rowspan="1">457</td></tr><tr class="passedodd"><td rowspan="5">com.Selenium.CustomerDetailsTest</td><td><a href="#m5">enterCustomerEmail</a></td><td rowspan="1">1797588001617</td><td rowspan="1">230</td></tr><tr class="passedodd"><td><a href="#m6">enterCustomerMessage</a></td><td rowspan="1">1797588007162</td><td rowspan="1">378</td></tr><tr class="passedodd"><td><a href="#m7">enterCustomerName</a></td><td rowspan="1">1797587999132</td><td rowspan="1">293</td></tr><tr class="passedodd"><td><a href="#m8">enterCustomerPhone</a></td><td rowspan="1">1797588004653</td><td rowspan="1">255</td></tr><tr class="passedodd"><td><a href="#m9">submitCustomerDetails</a></td><td rowspan="1">1797588009764</td><td rowspan="1">756</td></tr><tr class="passedeven"><td rowspan="1">com.Selenium.EndToEndTest</td><td><a href="#m10">completeShoppingFlow</a></td><td rowspan="1">1797588014964</td><td rowspan="1">899</td></tr><tr class="passedodd"><td rowspan="5">com.Selenium.HomePageTest</td><td><a href="#m11">verifyCartSection</a></td><td rowspan="1">1797587973502</td><td rowspan="1">86</td></tr><tr class="passedodd"><td><a href="#m12">verifyContactSection</a></td><td rowspan="1">1797587975552</td><td rowspan="1">86</td></tr><tr class="passedodd"><td><a href="#m13">verifyProductSection</a></td><td rowspan="1">1797587971306</td><td rowspan="1">98</td></tr><tr class="passedodd"><td><a href="#m14">verifyTitle</a></td><td rowspan="1">1797587966653</td><td rowspan="1">57</td></tr><tr class="passedodd"><td><a href="#m15">verifyURL</a></td><td rowspan="1">1797587969070</td><td rowspan="1">37</td></tr><tr class="passedeven"><td rowspan="4">com.Selenium.ProductTest</td><td><a href="#m16">verifyAddToCartButtons</a></td><td rowspan="1">1797587986341</td><td rowspan="1">46</td></tr><tr class="passedeven"><td><a href="#m17">verifyProductImages</a></td><td rowspan="1">1797587983309</td><td rowspan="1">228</td></tr><tr class="passedeven"><td><a href="#m18">verifyProductNames</a></td><td rowspan="1">1797587980776</td><td rowspan="1">150</td></tr><tr class="passedeven"><td><a href="#m19">verifyProducts</a></td><td rowspan="1">1797587978484</td><td rowspan="1">54</td></tr></tbody>
+</table>
+<h2>Online Shopping Regression Tests</h2><h3 id="m0">com.Selenium.CartTest#verifyCartCount</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: expected [Total Items: 1] but found [Total Items: 0]
+	at com.Selenium.CartTest.verifyCartCount(CartTest.java:28)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.Selenium.CartTest#verifyEmptyCartOrder</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: BUG02: Order placed with an empty cart! expected [true] but found [false]
+	at com.Selenium.CartTest.verifyEmptyCartOrder(CartTest.java:56)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.Selenium.CustomerDetailsTest#verifyEmptyName</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: BUG03: Name field accepts empty input! expected [true] but found [false]
+	at com.Selenium.CustomerDetailsTest.verifyEmptyName(CustomerDetailsTest.java:75)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.Selenium.CartTest#addProductToCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.Selenium.CartTest#placeOrder</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.Selenium.CustomerDetailsTest#enterCustomerEmail</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.Selenium.CustomerDetailsTest#enterCustomerMessage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.Selenium.CustomerDetailsTest#enterCustomerName</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.Selenium.CustomerDetailsTest#enterCustomerPhone</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.Selenium.CustomerDetailsTest#submitCustomerDetails</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.Selenium.EndToEndTest#completeShoppingFlow</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">com.Selenium.HomePageTest#verifyCartSection</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">com.Selenium.HomePageTest#verifyContactSection</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">com.Selenium.HomePageTest#verifyProductSection</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">com.Selenium.HomePageTest#verifyTitle</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">com.Selenium.HomePageTest#verifyURL</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m16">com.Selenium.ProductTest#verifyAddToCartButtons</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m17">com.Selenium.ProductTest#verifyProductImages</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m18">com.Selenium.ProductTest#verifyProductNames</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m19">com.Selenium.ProductTest#verifyProducts</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>

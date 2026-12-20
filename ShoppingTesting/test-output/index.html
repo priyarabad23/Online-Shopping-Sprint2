@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-EasyShop_Automation_Suite" class="navigator-link">
+              <span class="suite-name border-failed">EasyShop Automation Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-EasyShop_Automation_Suite" class="navigator-link ">
+                    <span>C:\Users\PRIYA RABAD\eclipse-workspace\ShoppingTesting\src\test\java\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-EasyShop_Automation_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-EasyShop_Automation_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-EasyShop_Automation_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-EasyShop_Automation_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-EasyShop_Automation_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-EasyShop_Automation_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">20 methods, 3 failed,   17 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-EasyShop_Automation_Suite" class="hide-methods failed suite-EasyShop_Automation_Suite"> (hide)</a> <!-- hide-methods failed suite-EasyShop_Automation_Suite -->
+                      <a href="#" panel-name="suite-EasyShop_Automation_Suite" class="show-methods failed suite-EasyShop_Automation_Suite"> (show)</a> <!-- show-methods failed suite-EasyShop_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-EasyShop_Automation_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.CartTest" class="method navigator-link" hash-for-method="verifyCartCount">verifyCartCount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.CartTest" class="method navigator-link" hash-for-method="verifyEmptyCartOrder">verifyEmptyCartOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.CustomerDetailsTest" class="method navigator-link" hash-for-method="verifyEmptyName">verifyEmptyName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-EasyShop_Automation_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-EasyShop_Automation_Suite" class="hide-methods passed suite-EasyShop_Automation_Suite"> (hide)</a> <!-- hide-methods passed suite-EasyShop_Automation_Suite -->
+                      <a href="#" panel-name="suite-EasyShop_Automation_Suite" class="show-methods passed suite-EasyShop_Automation_Suite"> (show)</a> <!-- show-methods passed suite-EasyShop_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-EasyShop_Automation_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.CartTest" class="method navigator-link" hash-for-method="addProductToCart">addProductToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.EndToEndTest" class="method navigator-link" hash-for-method="completeShoppingFlow">completeShoppingFlow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.CustomerDetailsTest" class="method navigator-link" hash-for-method="enterCustomerEmail">enterCustomerEmail</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.CustomerDetailsTest" class="method navigator-link" hash-for-method="enterCustomerMessage">enterCustomerMessage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.CustomerDetailsTest" class="method navigator-link" hash-for-method="enterCustomerName">enterCustomerName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.CustomerDetailsTest" class="method navigator-link" hash-for-method="enterCustomerPhone">enterCustomerPhone</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.CartTest" class="method navigator-link" hash-for-method="placeOrder">placeOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.CustomerDetailsTest" class="method navigator-link" hash-for-method="submitCustomerDetails">submitCustomerDetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.ProductTest" class="method navigator-link" hash-for-method="verifyAddToCartButtons">verifyAddToCartButtons</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.HomePageTest" class="method navigator-link" hash-for-method="verifyCartSection">verifyCartSection</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.HomePageTest" class="method navigator-link" hash-for-method="verifyContactSection">verifyContactSection</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.ProductTest" class="method navigator-link" hash-for-method="verifyProductImages">verifyProductImages</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.ProductTest" class="method navigator-link" hash-for-method="verifyProductNames">verifyProductNames</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.HomePageTest" class="method navigator-link" hash-for-method="verifyProductSection">verifyProductSection</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.ProductTest" class="method navigator-link" hash-for-method="verifyProducts">verifyProducts</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.HomePageTest" class="method navigator-link" hash-for-method="verifyTitle">verifyTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-EasyShop_Automation_Suite" title="com.Selenium.HomePageTest" class="method navigator-link" hash-for-method="verifyURL">verifyURL</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-EasyShop_Automation_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-EasyShop_Automation_Suite" class="panel EasyShop_Automation_Suite">
+          <div class="suite-EasyShop_Automation_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.Selenium.CustomerDetailsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyEmptyName">
+                  </a> <!-- verifyEmptyName -->
+                  <span class="method-name">verifyEmptyName</span>
+                  <div class="stack-trace">java.lang.AssertionError: BUG03: Name field accepts empty input! expected [true] but found [false]
+	at com.Selenium.CustomerDetailsTest.verifyEmptyName(CustomerDetailsTest.java:75)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-EasyShop_Automation_Suite-class-failed -->
+          <div class="suite-EasyShop_Automation_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.Selenium.CartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCartCount">
+                  </a> <!-- verifyCartCount -->
+                  <span class="method-name">verifyCartCount</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [Total Items: 1] but found [Total Items: 0]
+	at com.Selenium.CartTest.verifyCartCount(CartTest.java:28)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyEmptyCartOrder">
+                  </a> <!-- verifyEmptyCartOrder -->
+                  <span class="method-name">verifyEmptyCartOrder</span>
+                  <div class="stack-trace">java.lang.AssertionError: BUG02: Order placed with an empty cart! expected [true] but found [false]
+	at com.Selenium.CartTest.verifyEmptyCartOrder(CartTest.java:56)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-EasyShop_Automation_Suite-class-failed -->
+          <div class="suite-EasyShop_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.Selenium.EndToEndTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="completeShoppingFlow">
+                  </a> <!-- completeShoppingFlow -->
+                  <span class="method-name">completeShoppingFlow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-EasyShop_Automation_Suite-class-passed -->
+          <div class="suite-EasyShop_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.Selenium.CustomerDetailsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterCustomerEmail">
+                  </a> <!-- enterCustomerEmail -->
+                  <span class="method-name">enterCustomerEmail</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterCustomerMessage">
+                  </a> <!-- enterCustomerMessage -->
+                  <span class="method-name">enterCustomerMessage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterCustomerName">
+                  </a> <!-- enterCustomerName -->
+                  <span class="method-name">enterCustomerName</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterCustomerPhone">
+                  </a> <!-- enterCustomerPhone -->
+                  <span class="method-name">enterCustomerPhone</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="submitCustomerDetails">
+                  </a> <!-- submitCustomerDetails -->
+                  <span class="method-name">submitCustomerDetails</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-EasyShop_Automation_Suite-class-passed -->
+          <div class="suite-EasyShop_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.Selenium.ProductTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAddToCartButtons">
+                  </a> <!-- verifyAddToCartButtons -->
+                  <span class="method-name">verifyAddToCartButtons</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductImages">
+                  </a> <!-- verifyProductImages -->
+                  <span class="method-name">verifyProductImages</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductNames">
+                  </a> <!-- verifyProductNames -->
+                  <span class="method-name">verifyProductNames</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProducts">
+                  </a> <!-- verifyProducts -->
+                  <span class="method-name">verifyProducts</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-EasyShop_Automation_Suite-class-passed -->
+          <div class="suite-EasyShop_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.Selenium.CartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addProductToCart">
+                  </a> <!-- addProductToCart -->
+                  <span class="method-name">addProductToCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="placeOrder">
+                  </a> <!-- placeOrder -->
+                  <span class="method-name">placeOrder</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-EasyShop_Automation_Suite-class-passed -->
+          <div class="suite-EasyShop_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.Selenium.HomePageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCartSection">
+                  </a> <!-- verifyCartSection -->
+                  <span class="method-name">verifyCartSection</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyContactSection">
+                  </a> <!-- verifyContactSection -->
+                  <span class="method-name">verifyContactSection</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductSection">
+                  </a> <!-- verifyProductSection -->
+                  <span class="method-name">verifyProductSection</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyTitle">
+                  </a> <!-- verifyTitle -->
+                  <span class="method-name">verifyTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyURL">
+                  </a> <!-- verifyURL -->
+                  <span class="method-name">verifyURL</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-EasyShop_Automation_Suite-class-passed -->
+        </div> <!-- panel EasyShop_Automation_Suite -->
+        <div panel-name="test-xml-EasyShop_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\PRIYA RABAD\eclipse-workspace\ShoppingTesting\src\test\java\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;EasyShop Automation Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Online Shopping Regression Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.Selenium.BaseTest&quot;/&gt;
+      &lt;class name=&quot;com.Selenium.HomePageTest&quot;/&gt;
+      &lt;class name=&quot;com.Selenium.ProductTest&quot;/&gt;
+      &lt;class name=&quot;com.Selenium.CartTest&quot;/&gt;
+      &lt;class name=&quot;com.Selenium.CustomerDetailsTest&quot;/&gt;
+      &lt;class name=&quot;com.Selenium.EndToEndTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Online Shopping Regression Tests --&gt;
+&lt;/suite&gt; &lt;!-- EasyShop Automation Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-EasyShop_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for EasyShop Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Online Shopping Regression Tests (6 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-EasyShop_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for EasyShop Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-EasyShop_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for EasyShop Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_EasyShop_Automation_Suite');
+function tableData_EasyShop_Automation_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(20);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'completeShoppingFlow')
+data.setCell(0, 2, 'com.Selenium.EndToEndTest')
+data.setCell(0, 3, 899);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'submitCustomerDetails')
+data.setCell(1, 2, 'com.Selenium.CustomerDetailsTest')
+data.setCell(1, 3, 756);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'placeOrder')
+data.setCell(2, 2, 'com.Selenium.CartTest')
+data.setCell(2, 3, 457);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'enterCustomerMessage')
+data.setCell(3, 2, 'com.Selenium.CustomerDetailsTest')
+data.setCell(3, 3, 378);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'addProductToCart')
+data.setCell(4, 2, 'com.Selenium.CartTest')
+data.setCell(4, 3, 313);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifyCartCount')
+data.setCell(5, 2, 'com.Selenium.CartTest')
+data.setCell(5, 3, 301);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'enterCustomerName')
+data.setCell(6, 2, 'com.Selenium.CustomerDetailsTest')
+data.setCell(6, 3, 293);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyEmptyCartOrder')
+data.setCell(7, 2, 'com.Selenium.CartTest')
+data.setCell(7, 3, 270);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'enterCustomerPhone')
+data.setCell(8, 2, 'com.Selenium.CustomerDetailsTest')
+data.setCell(8, 3, 255);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'enterCustomerEmail')
+data.setCell(9, 2, 'com.Selenium.CustomerDetailsTest')
+data.setCell(9, 3, 230);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyProductImages')
+data.setCell(10, 2, 'com.Selenium.ProductTest')
+data.setCell(10, 3, 228);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'verifyProductNames')
+data.setCell(11, 2, 'com.Selenium.ProductTest')
+data.setCell(11, 3, 150);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'verifyProductSection')
+data.setCell(12, 2, 'com.Selenium.HomePageTest')
+data.setCell(12, 3, 98);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'verifyContactSection')
+data.setCell(13, 2, 'com.Selenium.HomePageTest')
+data.setCell(13, 3, 86);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'verifyCartSection')
+data.setCell(14, 2, 'com.Selenium.HomePageTest')
+data.setCell(14, 3, 86);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'verifyEmptyName')
+data.setCell(15, 2, 'com.Selenium.CustomerDetailsTest')
+data.setCell(15, 3, 61);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'verifyTitle')
+data.setCell(16, 2, 'com.Selenium.HomePageTest')
+data.setCell(16, 3, 57);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'verifyProducts')
+data.setCell(17, 2, 'com.Selenium.ProductTest')
+data.setCell(17, 3, 54);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'verifyAddToCartButtons')
+data.setCell(18, 2, 'com.Selenium.ProductTest')
+data.setCell(18, 3, 46);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'verifyURL')
+data.setCell(19, 2, 'com.Selenium.HomePageTest')
+data.setCell(19, 3, 37);
+window.suiteTableData['EasyShop_Automation_Suite']= { tableData: data, tableDiv: 'times-div-EasyShop_Automation_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 5 seconds</span>
+              <div id="times-div-EasyShop_Automation_Suite">
+              </div> <!-- times-div-EasyShop_Automation_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-EasyShop_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for EasyShop Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-EasyShop_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-EasyShop_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Selenium.HomePageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyTitle</span>
+                <span class="method-start">4102 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">4182 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">4700 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyURL</span>
+                <span class="method-start">6519 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">6561 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">7030 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductSection</span>
+                <span class="method-start">8755 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">8858 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">9269 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCartSection</span>
+                <span class="method-start">10951 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">11042 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">11400 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyContactSection</span>
+                <span class="method-start">13001 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">13092 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Selenium.ProductTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">14100 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProducts</span>
+                <span class="method-start">15933 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">16002 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">16483 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductNames</span>
+                <span class="method-start">18225 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">18382 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">18766 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductImages</span>
+                <span class="method-start">20758 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">20990 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">21567 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAddToCartButtons</span>
+                <span class="method-start">23790 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">23845 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Selenium.CartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">24250 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addProductToCart</span>
+                <span class="method-start">26156 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">26479 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">26901 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyCartCount</span>
+                <span class="method-start">28788 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">29118 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">29564 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">placeOrder</span>
+                <span class="method-start">31450 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">31908 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">32193 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyEmptyCartOrder</span>
+                <span class="method-start">34231 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">34503 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Selenium.CustomerDetailsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">34816 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">enterCustomerName</span>
+                <span class="method-start">36581 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">36890 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">37280 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">enterCustomerEmail</span>
+                <span class="method-start">39066 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">39298 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">40283 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">enterCustomerPhone</span>
+                <span class="method-start">42102 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">42362 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">42583 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">enterCustomerMessage</span>
+                <span class="method-start">44611 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">44992 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">45273 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">submitCustomerDetails</span>
+                <span class="method-start">47213 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">47972 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">48230 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyEmptyName</span>
+                <span class="method-start">50095 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">50158 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.Selenium.EndToEndTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">50531 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">completeShoppingFlow</span>
+                <span class="method-start">52413 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">close</span>
+                <span class="method-start">53314 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

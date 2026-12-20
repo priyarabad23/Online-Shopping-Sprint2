@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [EasyShop Automation Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Online Shopping Regression Tests(failed)">
+    <classes>
+      <class name="com.Selenium.CustomerDetailsTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="verifyEmptyName"/>
+          <include name="close"/>
+        </methods>
+      </class> <!-- com.Selenium.CustomerDetailsTest -->
+      <class name="com.Selenium.CartTest">
+        <methods>
+          <include name="verifyEmptyCartOrder"/>
+          <include name="verifyCartCount"/>
+          <include name="setUp"/>
+          <include name="close"/>
+        </methods>
+      </class> <!-- com.Selenium.CartTest -->
+    </classes>
+  </test> <!-- Online Shopping Regression Tests(failed) -->
+</suite> <!-- Failed suite [EasyShop Automation Suite] -->

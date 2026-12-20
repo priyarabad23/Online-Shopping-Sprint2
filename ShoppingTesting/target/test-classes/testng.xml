@@ -1,0 +1,21 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="EasyShop Automation Suite">
+
+    <test name="Online Shopping Regression Tests">
+
+        <classes>
+
+            <class name="com.Selenium.BaseTest"/>
+            <class name="com.Selenium.HomePageTest"/>
+            <class name="com.Selenium.ProductTest"/>
+            <class name="com.Selenium.CartTest"/>
+            <class name="com.Selenium.CustomerDetailsTest"/>
+            <class name="com.Selenium.EndToEndTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
